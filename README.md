@@ -8,7 +8,7 @@
 
 <p>
   <a href="https://github.com/Keepsmile31/WallHaven/releases/latest"><img src="https://img.shields.io/github/v/release/Keepsmile31/WallHaven?style=flat-square&logo=github&color=FF6B35&label=Release" alt="Release" /></a>
-  <a href="https://github.com/Keepsmile31/WallHaven/releases"><img src="https://img.shields.io/badge/Version-v2.6.3%20(27)-2E7D32?style=flat-square&logo=semanticrelease" alt="Version" /></a>
+  <a href="https://github.com/Keepsmile31/WallHaven/releases"><img src="https://img.shields.io/badge/Version-v2.6.6%20(28)-2E7D32?style=flat-square&logo=semanticrelease" alt="Version" /></a>
   <a href="https://developer.android.com"><img src="https://img.shields.io/badge/Android-14%2B%20(API%2034%2B)-3DDC84?style=flat-square&logo=android" alt="Android 14+" /></a>
   <a href="https://kotlinlang.org"><img src="https://img.shields.io/badge/Kotlin-2.2.10-7F52FF?style=flat-square&logo=kotlin" alt="Kotlin" /></a>
   <a href="https://developer.android.com/compose"><img src="https://img.shields.io/badge/Compose-Material%203-4285F4?style=flat-square&logo=jetpackcompose" alt="Jetpack Compose" /></a>

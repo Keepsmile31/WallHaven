@@ -688,7 +688,7 @@ internal fun SettingsAboutScreen(
                         hapticHelper.vibrateClick(settings.hapticFeedback)
                         val browserIntent = Intent(
                             Intent.ACTION_VIEW,
-                            Uri.parse("https://1815318986.share.123pan.cn/123pan/ngLtVv-8xfm3")
+                            Uri.parse("https://pan.quark.cn/s/e642066a08ac")
                         )
                         try {
                             context.startActivity(browserIntent)
@@ -706,7 +706,7 @@ internal fun SettingsAboutScreen(
                         modifier = Modifier.size(16.dp)
                     )
                     Spacer(modifier = Modifier.width(6.dp))
-                    Text("版本更新 (123网盘)")
+                    Text("历史版本与更新（网盘）")
                 }
             }
         }

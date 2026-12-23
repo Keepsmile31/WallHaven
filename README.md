@@ -56,7 +56,7 @@
 ## <img src="https://api.iconify.design/ic/baseline-download.svg?color=%230EA5E9" width="24" height="24" align="absmiddle" alt="" /> 下载安装
 
 > [!IMPORTANT]
-> **运行环境**：Android 14+（API 34+） · `arm64-v8a` · 当前版本 `v2.6.3 (27)`
+> **运行环境**：Android 14+（API 34+） · `arm64-v8a` · 当前版本 `v2.6.6 (28)`
 
 | 下载渠道 | 获取地址与说明 |
 | :--- | :--- |

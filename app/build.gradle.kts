@@ -13,7 +13,7 @@ android {
     minSdk = 34
     targetSdk = 37
     versionCode = 28
-    versionName = "2.6.4"
+    versionName = "2.6.6"
 
     ndk {
       abiFilters.clear()

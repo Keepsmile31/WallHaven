@@ -761,7 +761,7 @@ private fun ApiKeyDialog(
                         onClick = {
                             val intent = Intent(
                                 Intent.ACTION_VIEW,
-                                Uri.parse("https://1815318986.share.123pan.cn/123pan/ngLtVv-N3Fm3")
+                                Uri.parse("https://pan.quark.cn/s/2f53cec7606d")
                             )
                             try {
                                 context.startActivity(intent)
@@ -782,7 +782,7 @@ private fun ApiKeyDialog(
                         )
                         Spacer(modifier = Modifier.width(6.dp))
                         Text(
-                            text = "前往 123网盘 获取 API Key",
+                            text = "前往网盘获取 API Key",
                             fontSize = 12.sp,
                             maxLines = 1,
                             softWrap = false,

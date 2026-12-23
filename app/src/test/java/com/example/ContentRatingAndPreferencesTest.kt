@@ -188,7 +188,7 @@ class ContentRatingAndPreferencesTest {
         composeTestRule.onNodeWithTag("api_key_123pan_btn")
             .performScrollTo()
             .assertIsDisplayed()
-        composeTestRule.onNodeWithText("前往 123网盘 获取 API Key").assertIsDisplayed()
+        composeTestRule.onNodeWithText("前往网盘获取 API Key").assertIsDisplayed()
         composeTestRule.onNodeWithTag("api_key_123pan_btn").performClick()
         composeTestRule.waitForIdle()
 
@@ -197,7 +197,7 @@ class ContentRatingAndPreferencesTest {
         ).nextStartedActivity
         assertEquals(android.content.Intent.ACTION_VIEW, launchedIntent?.action)
         assertEquals(
-            "https://1815318986.share.123pan.cn/123pan/ngLtVv-N3Fm3",
+            "https://pan.quark.cn/s/2f53cec7606d",
             launchedIntent?.dataString
         )
     }

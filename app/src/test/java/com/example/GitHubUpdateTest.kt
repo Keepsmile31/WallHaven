@@ -234,7 +234,7 @@ class GitHubUpdateTest {
         composeTestRule.waitForIdle()
         val updatePanIntent = shadowOf(ApplicationProvider.getApplicationContext<Application>()).nextStartedActivity
         assertEquals(Intent.ACTION_VIEW, updatePanIntent?.action)
-        assertEquals("https://1815318986.share.123pan.cn/123pan/ngLtVv-8xfm3", updatePanIntent?.dataString)
+        assertEquals("https://pan.quark.cn/s/e642066a08ac", updatePanIntent?.dataString)
     }
 
     @Test
